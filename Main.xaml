@@ -1,0 +1,719 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="730,14676" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uue="clr-namespace:UiPath.UIAutomationNext.Exceptions;assembly=UiPath.UIAutomationNext" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="104">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Database</x:String>
+      <x:String>UiPath.Database.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.Core.Activities.SAP</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Core.Activities.TextModifications</x:String>
+      <x:String>UiPath.Activities.System.Workflow.Business</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.Shared.ObjectLibrary</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Exceptions</x:String>
+      <x:String>UiPath.Activities.Contracts</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="124">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Activities.Contracts</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Database</AssemblyReference>
+      <AssemblyReference>UiPath.Database.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="638,15038" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="FooterNumOperacion" />
+      <Variable x:TypeArguments="x:String" Name="NumOperacion" />
+      <Variable x:TypeArguments="ui:DatabaseConnection" Name="BDSAP" />
+      <Variable x:TypeArguments="sd:DataTable" Name="RegistroBD" />
+      <Variable x:TypeArguments="x:String" Name="Banco" />
+      <Variable x:TypeArguments="x:String" Name="CodBanco" />
+      <Variable x:TypeArguments="x:String" Name="MonedaOrigen" />
+      <Variable x:TypeArguments="x:String" Name="MonedaDestino" />
+      <Variable x:TypeArguments="x:Decimal" Name="MontoOrigen" />
+      <Variable x:TypeArguments="x:Decimal" Name="TC" />
+      <Variable x:TypeArguments="x:Decimal" Name="MontoDestino" />
+      <Variable x:TypeArguments="x:Int32" Name="IdRegistro" />
+      <Variable x:TypeArguments="sd:DataTable" Name="BancoSAP" />
+      <Variable x:TypeArguments="x:String" Name="BancoPropio" />
+      <Variable x:TypeArguments="x:String" Name="ClaveSQL" />
+      <Variable x:TypeArguments="s:DateTime" Name="Fecha" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="622,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,136" sap2010:WorkflowViewState.IdRef="Sequence_9">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:GetPassword DisplayName="Private: Get Password" sap:VirtualizedContainerService.HintSize="354,48" sap2010:WorkflowViewState.IdRef="GetPassword_1" ProtectedPassword="AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAL2YvIghSGkehXeNbEc3ehgAAAAACAAAAAAADZgAAwAAAABAAAACbWjup57YcWfYvyRvWHAa3AAAAAASAAACgAAAAEAAAAM4hg4xwD8amyvDI901A5XIQAAAAeoCDkQFbNYDpY9GGHq6ZxRQAAADZC7zXyukqRtjWg/k29xYN4eWIEg==" Result="[ClaveSQL]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:GetPassword DisplayName="Private: Get Password" sap:VirtualizedContainerService.HintSize="622,57" sap2010:WorkflowViewState.IdRef="GetPassword_2" ProtectedPassword="AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAv6JUyHBIJ0OGB/aWjFyD9AAAAAACAAAAAAADZgAAwAAAABAAAAAokjBeMEpkuWed/Pxqkon7AAAAAASAAACgAAAAEAAAAMARHNDv0lKzGtjUdreYXGoQAAAAFfR93H037Mbqs8+p+vdf1xQAAABJW3Ywt7lnRU4J2R57oBQlqLNVIQ==" Result="[ClaveSQL]" />
+    <ui:DatabaseConnect DisplayName="Connect to database" sap:VirtualizedContainerService.HintSize="622,92" sap2010:WorkflowViewState.IdRef="DatabaseConnect_1" ProviderName="Microsoft.Data.SqlClient" ConnectionString="[&quot;Sensurado&quot;+ClaveSQL+&quot;;Encrypt=False&quot;]" DatabaseConnection="[BDSAP]" />
+    <ui:ExecuteQuery ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" CommandType="Text" DataTable="[RegistroBD]" DisplayName="Run query" ExistingDbConnection="[BDSAP]" sap:VirtualizedContainerService.HintSize="622,121" sap2010:WorkflowViewState.IdRef="ExecuteQuery_1" Sql="Select * from FXPF_FTR_SAP where NumOperacion is null">
+      <ui:ExecuteQuery.Parameters>
+        <scg:Dictionary x:TypeArguments="x:String, Argument" />
+      </ui:ExecuteQuery.Parameters>
+    </ui:ExecuteQuery>
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[RegistroBD.Rows.Count&lt;&gt;0]" DisplayName="While" sap:VirtualizedContainerService.HintSize="622,14688" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+      <ui:InterruptibleWhile.Body>
+        <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="586,14497" sap2010:WorkflowViewState.IdRef="Sequence_8">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[RegistroBD]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="552,2695" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+            <ui:ForEachRow.Body>
+              <ActivityAction x:TypeArguments="sd:DataRow">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRowRegistro" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="518,2547" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="0" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_1" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:Int32">[IdRegistro]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="1" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_11" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="s:DateTime">[Fecha]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="3" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_8" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:String">[Banco]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="4" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_2" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:String">[MonedaOrigen]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="5" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_3" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:Decimal">[MontoOrigen]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="6" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_4" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:String">[MonedaDestino]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="7" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,221" sap2010:WorkflowViewState.IdRef="GetRowItem_5" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:Decimal">[MontoDestino]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="8" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="484,187" sap2010:WorkflowViewState.IdRef="GetRowItem_6" Row="[CurrentRowRegistro]">
+                    <ui:GetRowItem.Value>
+                      <OutArgument x:TypeArguments="x:Decimal">[TC]</OutArgument>
+                    </ui:GetRowItem.Value>
+                  </ui:GetRowItem>
+                  <ui:ExecuteQuery ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" CommandType="Text" DataTable="[BancoSap]" DisplayName="Run query" ExistingDbConnection="[BDSAP]" sap:VirtualizedContainerService.HintSize="484,121" sap2010:WorkflowViewState.IdRef="ExecuteQuery_2" Sql="[&quot;Select * from FXPF_BANCOS where Banco='&quot;+Banco+&quot;'&quot;]">
+                    <ui:ExecuteQuery.Parameters>
+                      <scg:Dictionary x:TypeArguments="x:String, Argument" />
+                    </ui:ExecuteQuery.Parameters>
+                  </ui:ExecuteQuery>
+                  <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[BancoSap]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="484,632" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
+                    <ui:ForEachRow.Body>
+                      <ActivityAction x:TypeArguments="sd:DataRow">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRowBanco" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Cuerpo" sap:VirtualizedContainerService.HintSize="451,493" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="2" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="416,221" sap2010:WorkflowViewState.IdRef="GetRowItem_9" Row="[CurrentRowBanco]">
+                            <ui:GetRowItem.Value>
+                              <OutArgument x:TypeArguments="x:String">[CodBanco]</OutArgument>
+                            </ui:GetRowItem.Value>
+                          </ui:GetRowItem>
+                          <ui:GetRowItem Column="{x:Null}" ColumnName="{x:Null}" ColumnIndex="3" DisplayName="Obtener elemento de fila" sap:VirtualizedContainerService.HintSize="416,212" sap2010:WorkflowViewState.IdRef="GetRowItem_10" Row="[CurrentRowBanco]">
+                            <ui:GetRowItem.Value>
+                              <OutArgument x:TypeArguments="x:String">[BancoPropio]</OutArgument>
+                            </ui:GetRowItem.Value>
+                          </ui:GetRowItem>
+                        </Sequence>
+                      </ActivityAction>
+                    </ui:ForEachRow.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:ForEachRow>
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEachRow.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:ForEachRow>
+          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="552,11630" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch.Try>
+              <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="Use Application: SAP Logon Pad 750" sap:VirtualizedContainerService.HintSize="502,10973" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V2">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="468,10680" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="434,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Double" DisplayName="Type Into 'Conexiones'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,251" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="GE4" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvElementArea="587, 98, 161, 24" CvTextArea="594, 103, 108, 13" CvTextArgument="Filtrar elementos" CvType="InputBox" DesignTimeRectangle="588, 99, 160, 22" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'Filtrar elementos'" FullSelectorArgument="&lt;wnd ctrlid='1091' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1091' /&gt;" Guid="760c7a5e-cb61-47b6-b0c7-8178c82b7c4b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAKQAAAAaCAYAAAA5dfdEAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMNSURBVHhe7VdNzuMgDJ2j5xacgjNUyiG4RBazmU1XjG1+YgOFFOlTiD4/ySoE27j2iyF//v57exWVVUQJqbKUZEK+Xi8VldukSUiF4g4oIRVLQQmpWApKSMVSUEIqlsI8IZ3127Y1xHoXVY7deLMfNHZ28/Zc8BYmYeU+iJhWwiL5uQPThMRibperefjdGB+5SbaJqPdBxrQS1sjPPZgkJBZzlDTnbe6WaRzsUjcN9rBmdu+g45r8DHZwuzdcV3SMtk0F7DTZh/FW6PH4AD1dWDOoS7+wbiwQ+QDimKAPsYgIrux74H+IOtm+lR983POHyzEO8oWxxYUHYpKQmNTBcYfFS4nG4z0pp+KGWZxj8hnh6DrAuhcWj3Tig5ZNCdKB4rlkU8RcxTTQhW5q4350OjB9cfSPfKXY4UHQKF5uWq/zc/oDcpaxEcHDNJCT2T8Mc4SMScpvJZOUKH5/5ONQXNZRynkTRdGGNu0OTsWKAZ4xXdPl+5XXlZOQY1917L3/dtEf5F2eIM/FHCEpCf23kHcNPhbJBOC8TDgWwu0WLvZwJENnSkc391HbMHRemLR3jumi7rlfIMn5F3Aeu/kFX3XssoOK/JC/+p5b5zBcXXjXfiqmCIkFGneolEg+bhW3THgoEPp3kNwD7mqyMC2bAsMXhvkY6hZHLs25Ppt/s29CQTqRnw/+KP+MkAHnnbZaehAmCIlJrY8RCVYkTHgm76i4gFYRxLOGTQkqckeHx3RFl3cp8X8A3/hqxV79N5aflj96FnXQlscCo3Ft1sYEIUtSNYCJSgp8TMnsFBeRdJIJfm3DfjnxLZsKoTC4b9CL3QO+QMktj+mKLieFsAV846sRe/+IDrnOH2/wgZT8E0gfaxENyg+oB+J7QlZJq8HvSfLOFAuWklYWN+K8E4FgMWGeCfnBpgIWJ+6Fwi/9MibAQJd3odIWj08RTsdXK/b6ChPssprwh3szf4ADfOZcwfqvvEMqFD8FJaRiKSghFUtBCalYCkpIxVL4SEgVlbukIqSKygqihFRZSN7+Px0NN8c6p0BOAAAAAElFTkSuQmCC" InformativeScreenshot="2a7fa57672feeceacfd60ba82e63a00c.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='#32770' title='SAP Logon Pad 750' /&gt;" SearchSteps="Selector, FuzzySelector, Image, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Conexiones" CvType="Text" DesignTimeRectangle="278, 102, 300, 22" ElementType="Text" FriendlyName="'Conexiones'" FullSelectorArgument="&lt;wnd ctrlid='1110' title='Conexiones' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1110' title='Conexiones' check:text='Conexiones' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAATAAAAAaCAYAAAAwuwAXAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJySURBVHhe7do/ahtBFMdxH8rXcJ06jXyDgMBgdb6BEc4ZjI2L9AFjBK7TCNaFLpAmIFyNd/7s7nujWWkUNJsM/hYfJM3OjB6C/fFG7NnvP+8GAGpEgAGoFgEGoFoEGIByXh7Ml6835vxo3838JbFfhAADUMy8DaJlk762V/OzDb4H8yN1TUgE2Ku5nc3MTLh+3ERz/gVb18Lcv6WuAfgfzTNCKO1X1lodYG9P5roNrNuVGOsCbfkqxgDgMB1CNpRSx8VOPPeoANuY+8VIt7W6azsx2f34uX2Xtngy635+6JRWPgz9nLhzGl+/flyIz2GeC8+4AytXg+XqGF0LIMd0HZjrvnJuVBkqfux5KQMgdGyzO/OcvO7Xy6DUoeXXuy7Q1qTGu/oK1+ACe1i78xlAlukCLPcmdUEXzxOho94Hcu/k9/hA6dfYOW042dAZ9hEBVrqG5HUAx9IhVPIImXvT2nl9J9ORHc3+8NBHM23oiHY7LBVgxWsI3x/G1D4Ask3Xge09Qm7Muhs/RXjsrI/5PXSgnjjADtbguaOnq2XstwEwZroAUwGgJ/lwC4FQ5Pim2YCxdXSvflwE2AQ1aHt+GwCjpn0OLASVvlF9GAzHuXC8OvAH+mh4dOtlB+Sup8JJhJZ6X7iGOOBcTd13A8iW+SS+f+pe/kf210/ih8ASdjuPEADdHHUcOxQeVrRehIMLojiY3GcZYIk9TliDNRwdPbUXgBNqg+vKdmp5x0YpEWAAMDF7ZLyynRcBBqBG7XGTAAPwaRBgAKpFgAGoFgEGoFoEGIBqEWAAqkWAAajWWdM05uLyGwBUpw+w7XYLABXZmg8TgjdtZtX2bAAAAABJRU5ErkJggg==" SearchSteps="Selector, FuzzySelector, Image, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,212" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'TextField Usuarios'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,251" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="RBTRTC01SDP" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="155, 194, 90, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'TextField Usuarios'" FullSelectorArgument="&lt;sap id='usr/txtRSYST-BNAME' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/txtRSYST-BNAME' /&gt;" Guid="474fd4f3-17d3-4246-b0c6-8ea0480b9bde" ImageBase64="" InformativeScreenshot="41fdd790d91a52bdaa5ca0181e57aaaf.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='SAP' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Clv.acc.'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,251" sap2010:WorkflowViewState.IdRef="NTypeInto_3" IsPassword="True" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="Sensurado" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="147, 209, 90, 20" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'PasswordField Clv.acc.'" FullSelectorArgument="&lt;sap id='usr/pwdRSYST-BCODE' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/pwdRSYST-BCODE' /&gt;" Guid="a9fe63f0-b23d-4ee1-9db5-6f606be894a2" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAF4AAAAYCAYAAABz00ofAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFOSURBVGhD7ZfBcYMwEEVVl2qgDl3cCEcV4Ro0meSgQrilCCfjkFH0BStjAk7s8er0H7NmZxfr8ADtYN6NSZ9f30lALiGw9twanBfxWyGs/wRY+39tyy2iGo4xMhqE3Jgi/iMnKBJd4BiuEUYSitdHxAOKb8jScREPKF4fcQznV8OV6ALHssP8MVxDctbP+Rr2ttnvxdhfxEuyFh+CT2GYFhny2Ycwd9h7tNcfJ/Hg5nAd8sXO2uTCMFcusHd/79gf5gzizzeGa3DJ5kWs/70Ie/f3Yt+VM5zvD1e8Mi6/Mvnw1uWdawF7D/W67lCkV/FItocreSZwXMWf8g+C4vWBY7gGFN+QpeMiHlC8PuIYzvnl2hA4lh2miD+dR4pvwCR+LJG3mimheH1EPKD4hiwdm5fXt4RAkaEfAA96Ha7y5CME1vRqdbjuXcCaRm1MP6DbV5ayecmyAAAAAElFTkSuQmCC" InformativeScreenshot="95600bf39e1133a0d8074e53d83cacfe.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='SAP' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Clv.acc." CvType="Text" DesignTimeRectangle="14, 209, 132, 20" ElementType="Text" FriendlyName="'Clv.acc.'" FullSelectorArgument="&lt;sap id='usr/lblRSYST-BCODE' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/lblRSYST-BCODE' check:text='Clv.acc.' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAIgAAAAYCAYAAAAh3LURAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKESURBVGhD7ZdBbiJBDEXrWFDHCaEPkyiijxIlAo1mFhwiKJHSuxwCRhkij3/ZLqpIN1KkhAXtL1mCh129qI/tDqT6++8jh8nZONlbCJklgwwlOhsng0EswqlEZ+Nm6/Wawo4BwmTfnTnLBjENJTobJ0sGUXYy0dk4WTZICU3OnFU7iEFokL0saDJdUFeyvjxnF8FOLqmbuykFvOZoTO5ek0FibJNBLK+v1tllsMElVczR0CqzJc3QObo2GWSjeX21zi6HDSypS2pCpJbbxIFpMRtkMp2zWQLNHosDH+cU2EAwjgk1vV0on9dRGw+/oV5GV0e3fH7m3rGUnJ8dltR3BhowQeTucV8y1e5ZdpDNAxuiQX+R2vtruXyT1X2qDVO6fRa2avjyr5ef8nCWcZPlODsvkxFzBPnmpBuUjJVy1CAdD58mm4jHD188Ok7O66t9f+XOYHkrrplnE5rkLOGm4fOc/TSrDGLaoTsMXRIbxJZU/NNnD8yQb2PA8oraeszo6ErdpOcZyqU39Z/n7HwsGWRbQHze8r/4qugIwiTS+GEzPOE7jMGjoGsjYdpUeaqUk42AnSPSDY+Y7ZERci0MqMtx73nOzsqqJbVMxKXjLQYXK4wXV3SJtKQuxCBg3BFiLPM+ZLdQEz2he7CJklDLxksG4XGTFlR2ltUhxESygxyYKO0m+mxTXSty9n0sG6SEpnS5eTQE6RL45xeXZItmWZtYZSI9g99+rngHgUFEHd2Ubyu69MI8xxxnm0G0seVn2nMhZ9/L8ogpIeTMGaQG2TPcK0KifHfmLBvENJTobJzsaEn9WrGzy2fFkrqnX7//eHhUUe0gCJMzZxA++5Lq7ATb03+cbtrDd7lNJAAAAABJRU5ErkJggg==" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,212" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'OkCodeField okcd'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,251" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="FTR_CREATE" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="48, 41, 142, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'OkCodeField okcd'" FullSelectorArgument="&lt;sap id='tbar[0]/okcd' /&gt;" FuzzySelectorArgument="&lt;sap id='tbar[0]/okcd' /&gt;" Guid="1b588b35-e87a-4c00-b069-c1b97f671ccc" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJIAAAAcCAYAAACKweYmAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC9SURBVHhe7drBCYQwFEXRVGub9mIJNuBMBAejP4ORvzwHHkgku7tMWUrZoq3ranZb1ErdHlJ0wezpmpDmeTYbXhgSjBASKYZCKt//EGlCqh9C4o0jpDoh8ZqQSCEkUgiJFEKiMU3Tvqve+UFINI5gztFEZ1dC4uYcznn/CInQSESVkOh6GlElJFIIiRRCIsVQSNAjJFIIiRRNSF5I8tYR0qMXktAjJFJ0QzIb3S0ks7f7hRQtumAWtbKUsn0Alvqe5E4/2vEAAAAASUVORK5CYII=" InformativeScreenshot="22dc40516b57a23d64815f6cf37e2743.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,212" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <uix:NSetText DisplayName="Set Text 'PE10'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_5" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="PE10" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvElementArea="173, 142, 37, 21" CvTextArea="177, 147, 29, 11" CvTextArgument="PE10" CvType="InputBox" DesignTimeRectangle="175, 143, 48, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'PE10'" FullSelectorArgument="&lt;sap id='usr/ctxt[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/ctxt[0]' /&gt;" Guid="7826f56a-974a-4bef-ae48-a2a524d812e7" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADQAAAAYCAYAAAC1Ft6mAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHnSURBVFhH7ZdNboMwEIV9Lt+gF/Epukhv4F2UdU6QDaraTbfZdB+xibrsAUqVNkz9HI9jnAGiQAWq+qQnwngw8+GfgHpTiiRDdV1Hs8aOSfeGr7lWinkgqWHKGNfEasuTYhFI3b/Mwuv12gPheIsbQFOLa0BNt8oD+R8JkBrQ4RChhqqqPBCOt/jvAaGjYzblpgYaYgWYeQNtaWUMGdEL2uyb+S1Ad2QcFMDY2hS+rbS6ET/Z0KnVtRcFWYOccyxV4do0rtGWyhBjtQMtaXcISVEH2i1bgKCLESpthIAKB8KnVmuySTVWXxYvxUrrnioHXf8m7cRJBoI/6esYkqJagEJrL5B7tKRDAQyEp53VFNUPWZBxo5QqAm1XwvQKXmzo/RvZHUDiGspHyBV/HiGeakOALs8bQMudKznTxys99AHJaygA+aJP5tGBxhmhKYDSKZcoX0OS+oHK7inXAbSv9rRZYAoO2BRS5UDY+fJUCQibguUg+s+eyvVATYjUfg1BTaBs206qlbdtJayv4Gx7tkaOQ6MBfR9n9scKIKnwtnhiBZhZAklbNtwHhBfBuQGN/rY9lf6BBHugx6dn39kcjM9o1JR/Wl/ruIZgFp9PFeNZA3XlSTEPJFlK/o2YdG84z2N1x2r6AYOB+D1w60+LAAAAAElFTkSuQmCC" InformativeScreenshot="dddd953abe84315501a84801736db896.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive" />
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Cl.producto'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_4" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="FPE" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="175, 165, 27, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Cl.producto'" FullSelectorArgument="&lt;sap id='usr/ctxt[1]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/ctxt[1]' /&gt;" Guid="e642b963-0786-4e32-9452-aeff33154f31" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAYCAYAAAACqyaBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACnSURBVEhL7dLBCoMwEATQ/f8vKvaQf/EzrGmaGZ2g0EOhOHtxYA87IA/DxhzR1vrmKNqv7oh/m18+/rcLlaUU2wyccg9KR4QjxLE4cSVeHca4cZgpuEziKh054XtnxxHiWJy4ch9cDr53dhzZDm5NOrilwxg3DjMFl9nxOkpHNrxyUg5OP0wcixNX+OwZOJ/9MT0bBqVr9MPj4BCVrm4c3LFUru1a+wBIvD2H3h6VNQAAAABJRU5ErkJggg==" InformativeScreenshot="04b122b332523c2dd28ca0d94f43c5c2.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Cl.producto" CvType="Text" DesignTimeRectangle="7, 165, 111, 20" ElementType="Text" FriendlyName="'Cl.producto'" FullSelectorArgument="&lt;sap id='usr/lbl[1]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/lbl[1]' check:text='Cl.producto' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHMAAAAYCAYAAADJcMJ/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMGSURBVGhD7ZYLbtswDIZ9Lfs8jW+TxWdpkGDY7tEW9U2SdBrfomTHQVe3iDoREGB/JkWFv6ioubz9CWr4rEOtsnJYI++LTpWVwUhMD9QqK4/RMesBWmVlMhNTbc6psjJYc3YAn3WoVVYOswvQklNlZTAS0wO1Wfa6C227C8+3/NZi4xC6bqB8i35i/zujY9YDNHx+3rWhaRob7W40MUfnNxe7GgMxdfMs+oHNszFs2zZsX/8ltjxmYqrhMwvZh6OxQ3jAooKY2CkopsblsauyD58ELOYgu++63/dgMxcgEK65UoBrx5500HajndxRPPmIIEOPvA97Zdb1HXVOksO+wYBYWkrepZO1jGHofFwPG9C9y1y0MZIc36dzpxcg7D7pSmMwyPKCiqk4Dwdm49BZ4Xi+JvQwIc+F3cLvaOdDH4sMsqEgOA/5YqyeBJjD/NA1XcsRNwtMyjl48HzZZslzYP6vPG0+kU0vQEf+cVokYmKTgoKRj3BpZmDc3bTj8w7yAhFzJwEKpN0LI4nNcyRrOYbexVEsWfzPNDbZkBibC86m76Ww6QUIxfQFFSOfiWgSe0sgX7zJZuFOoc5NujSLzXP4teSbQGz2ApTnIMFjp6rx2spizfkCAIba+SJd9eIZ+5xfXEGVYax2kPfToxqeSRD0Q9PCa6x2BuRTXxIILInFHC4uWQv6yTc1Xlt2AZI49JVTHtjC753Md9+sOTmAzziefsTbLDP4wVhkEe0J2CNedrTwKBA8I0d/+s+EVqPYTKATFRg6YS95sVMt9kDCYvFtHT6HFB2/0X+krEXnxJxovObohziyeBLQ+57zx/XFWLVSmF2AcicSxG58cmFxopGY0hkkmPONRYbhOshyIDP/PjwKJ6Njnr+1mz6J5U3G3/oh3UCwOBJJvzebA03Hm0BYsjHUN3aprY/mYyuJkZiny5sNtXexSfe9I7ay1Rgcs7ed0BZZ0n0LfpV9KjMx1eacKiuDkZhq15wqK4PZBejnr991FD7WuQBVdhdsnQtQZXfAQvgLQYCiJf7F6vgAAAAASUVORK5CYII=" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Clase de operación'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_6" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="702" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="175, 187, 27, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Clase'" FullSelectorArgument="&lt;sap id='usr/ctxt[2]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/ctxt[2]' /&gt;" Guid="c7561fd7-1718-4d4d-8765-f0624dcae689" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAYCAYAAAACqyaBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACdSURBVEhL5ZJBDoMwEAPz/xdV7SHfaikojVcMggdgHzqSEfFllM22Zd0G6J/AnV3bu0sJd3cl16H3bgvU2JE7wCNn+8yP4pTjLDmlg4t87+xyUXIdnHKIvLmosSfkOP994b6phZvihFzOiBxne88PpQN55FQiC8eFS66DUw419oS8xp6Q48wu3OP5GopKV7jwsXAEHN3x5ufS023jB7x6Sl9+CWmPAAAAAElFTkSuQmCC" InformativeScreenshot="25c011961a0c650ae791f62f8728e4da.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Clase de operacion" CvType="Text" DesignTimeRectangle="7, 187, 146, 20" ElementType="Text" FriendlyName="'Clase de operación'" FullSelectorArgument="&lt;sap id='usr/lbl[2]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/lbl[2]' check:text='Clase de operación' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAYCAYAAAAYuwRKAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQISURBVGhD7VcLTuMwEM2xaK5Dm9MU6FUq1Gq1ew4Kai8CyyLvvPHMZJw4AdoKpeAnWSKv87HHz2NTBcLff282FIUrHHAsV3UJoHCFA07hTFiKnFHhCgd8hmNhKYaMCle4z3L8xgJe6EOHonCFA47hWFieUBSucMCxXNUlgMIVDjiFM2EpckbGPd2Ful6Fg+dydufiKN/V7C7s3rO7WG4flrMqVM3WcR/1nTbHwlJ4o8OqDlVFi5ZxdbsPRLKwsNFqp/C+ipM5ERaEbFzO7hK4zKHc3c6+pagwso/3KKomrI3bhAZFIWFpBwGv8L6Ks3Bf3SELdzYu83jfhqaqw/LJcxHaQdY4aZ1upnbbptPlGIfY8pmfhZW0II3fyyH+PJIOuQ+ruo2jc1Qk8dBdLU60ZcjhWC70t5rn0/oO5JBuHf0WYTlSg3S9NLqHEgfGfIdyxN9GazVhrv94RwGocNqtFGwjwpK1tpwWYNuEyjraJqykKmsqlBUeNolYfI745pjfu7lYvDcWbU0x2e9+wbmSucjAxkIciGO22FzYiXA1B3fnj+TgurQxFWzna0DAeqvFJrWT2u1EuLgB380xWqtpc9XLKxE0FLrQnefE5uXRXU3KvaJQcuqzvpswh1CN29I3ndLHTl7EovgQdXx1EIdvi4dOStcz7HjQ9azdxjiJp4I0TrowckpM0QDH0fmM5kjmEtHmdTXorVfsNC/NDTXUuY3m6K0jos07XY6FpWADiMNvrjixnSvK7sZfBbJpVGB/BfDJQ7HMToduZITlQG4vXC8COc1pHM0bh6Iv8Hg16XzSwxGFhY0dzeHnQoBvtga83kz9NK92deExN+uu3Rzy3a7DxZs41z7ezegDnSARHzat34G46FwUxGvYthePkHBOuMzpZrDdQCeQoVC/dHNdV8rlsPmN5EjmQt9DNUjiiS8Nyytza3O4Dt7NAVsvNB9PMFWOhfVMf+gA4n+FcfGRoyuCFvwgC11DNPJv8jMXKhbmsGpYkBwLhZ9v2AbvlqubveXYNrHw+o0RsQ3XEgsczwN5xWY9j+8fIH6nItBYz3w1xXcMf0sHY085HBqTc5Ch+g7mEGGo38NADSAyfvzT2jUmw/LGri6uNjfE7eZAXBWaxrJ4hClzVZcA8DcXzl0J19SquYC8QXiLyG+zRbim08p7gTZvPm3HwEYn/yW5jezm5UKLXU0C9CKwTdM4IlygFw8bqXZ+LiwCF8NvJPsO5OgIkg+b2vgaELLrldqZgPQ33726ObpCUzuCfk+VM2EpckbfirPD4bicXeFO4lhYiiGjb8Vd8PUCXApnj/cxo8IV7rNc9vEOFK5wwLGcvbF+/f5TRhlnGz/v8V64L+F+3uO9cF/AvYX/vwxLIN0TlekAAAAASUVORK5CYII=" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Interm.'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_7" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[CodBanco]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="183, 216, 76, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Interm.'" FullSelectorArgument="&lt;sap id='usr/ctxt[3]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/ctxt[3]' /&gt;" Guid="580d4218-3833-4ad7-ba2a-53126fa8b9b8" ImageBase64="" InformativeScreenshot="1f5560f1bc13676422815ea19e4a98f8.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target DesignTimeRectangle="15, 216, 111, 20" ElementType="Text" FriendlyName="'Interm.'" FullSelectorArgument="&lt;sap id='usr/lbl[3]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/lbl[3]' check:text='Interm.' /&gt;" SearchSteps="Selector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Moneda operación'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_8" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[MonedaDestino]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="175, 407, 41, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Moneda'" FullSelectorArgument="&lt;sap id='usr/ctxt[5]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/ctxt[5]' /&gt;" Guid="acfc6746-e9a5-4f5f-b766-30981d7e29c5" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC0AAAAYCAYAAABurXSEAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACbSURBVFhH7ZNBCsMwDAT9/xeF5uA/tZcUAgpjuqIQyM2gBQ8I5CWHscm2z/cMwa4RFbP2Oz9+VC0b0iy99/KjS4zfQ9KV+fezk8Y1i+ggrQfOItpJs7hIwyriTOSH6yriTG7SLC7SsIo4E/nhuoo4k5s0i4s0eBbxfZzBuEjjOqTBQVoP3LbXHgxh9UlpbqEDIypn+U8rgNpZxAVBuGipxvkvPgAAAABJRU5ErkJggg==" InformativeScreenshot="a9478a6c16c0c9fb7ad1189b1d2f5148.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Moneda operacion" CvType="Text" DesignTimeRectangle="14, 407, 146, 20" ElementType="Text" FriendlyName="'Moneda operación'" FullSelectorArgument="&lt;sap id='usr/lbl[6]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/lbl[6]' check:text='Moneda operación' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAYCAYAAAAYuwRKAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPySURBVGhD7VhRauNADPWpQurbBFLfJVBKThIogbDsnqI/pZBbbH92oTCrp5Fm5Bnb2zQp2EUCffhZI2k0b2Qlzdvf9wBV0WfHHLsGY2KpjBk55tilWCPPk0aOOXYpxsSygIpjjkE+i6UZSwGIY45BrsF8eHfsSzAf3h37Emy+w/vLY1itH8PZYkN2i8Rew27dhKY7Geyja5eB1cP7eR/ahja9PWaM5NQR1tyHg8EganNzjIjVtnsm1qTd3LGBfTw/3H1rUkHq4Z2ItWruqFtEEkU5hQ3IJsRSqdaS3AwDwelAni0m0rMTcWxeWD284xNEBNrRrZJLFd6e7sNqS0q4QGIHskHbsKcryb6A0ydszx0Oehd2LzbGOfBnQN5hHSStTT5JyQ+IxTfc4KuH137OWCuaOi5rjM2CC0P+dlt9Z3JmfQ37tr8u+SOCx3WxLpoHtJ+L3RspOpXE5QtC+ytzq2PEd726iKosAauHdz5cIpBsFgU5bKkITyhKx8TSGWHzJGtPXSKBFg+kZH9ESryTOpEvcxhYl7pS9JnIjDzEp0rOb6zwZyYH8mIMsXG4sON1Oefzvs05k+JT35LTtE5zBjFkXYwRhe2KXLA3HSFU8j4icQfrUsbo1WUg7gKweninQkQC4fbhVh3DBgUA0QjnGUuKJfWkdWQjN1BvXyoK/Onhsl35iZWbm+JKLlUM8ccHVHYb8YcD4kNU7BQ66kzqfzRntpO9sR55HceQdRXBWW0u5d7ETuOWdZmKUe0jSo47f2xkeI9FxidoReTCTY63SoZ32wl4nek2ZVFsQVFAbvVW5XDLW0q2mZDl51DIIrYq2gXSAdFq7aylPyUWthb3ZnMyMZAziMH+JnLhvZlRQXJLcW1XJ0VuqbuWMeQ578P4Wwg2MrwLgVAUe6v0RoIsH73hPaLBznQl0dpOYijRQJh0aNpJzVoS9iU55sP9TydNuYx0G7WzhBzLpedP1pKmuJJbjlF0axsDtpZo1p/I3LHR4b0qsuC5oCMzQVkUecY7CGYZnbGgp84erpCAxM5AvZ/nnEe2g6iv+GmamGPEH96xfzLUtZiPuDOLvwP9WEmXyBByPJfYgcq/aXLcYoa03XWI9JZooipLwMaHd4sJXs1A6XNguldZFNjp4TImfw7qWnO4sRtEnH+FauEpaqf263ua+SZ+NeEg1dbuo5cvqT1IXivE0PdEEJaCkNO5DOxN9p8IpO/s5S1jlERTOxJ9njs233/eb41VBL9grWMXY/XwLvLtMCLW0j8vS8Ka33/eg6qKY45BrsESsVSGjBxzDHIJxsSC/Pj5y9X1ZpqG9zHmOebYZzAmlgVUHHMM8jkshH9J5/qbKmsVjwAAAABJRU5ErkJggg==" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <uix:NSetText DisplayName="Set Text 'Moneda'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_9" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[MonedaDestino]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="134, 326, 41, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Moneda'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[0]' /&gt;" Guid="34062e4f-25bf-4eb2-9f03-f3088c2102cb" ImageBase64="" InformativeScreenshot="65f8aabffec42c30265a1f80b3fd1c3c.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                <uix:Target DesignTimeRectangle="29, 326, 104, 20" ElementType="Text" FriendlyName="'Moneda'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[0]' check:text='Moneda' /&gt;" ImageBase64="" SearchSteps="Selector" />
+                                <uix:Target DesignTimeRectangle="29, 348, 104, 20" ElementType="Text" FriendlyName="'ImpteCpra'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[1]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[1]' check:text='ImpteCpra' /&gt;" SearchSteps="Selector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'ImpteCpra'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_10" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[Convert.ToDouble(MontoDestino).ToString]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="126, 341, 132, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'TextField ImpteCpra'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/txt[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/txt[0]' /&gt;" Guid="31747552-9b0f-44dc-ba8e-dee56850993a" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAIgAAAAYCAYAAAAh3LURAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADFSURBVGhD7dZBDsIwDAXR3v9ECBa9WUO/pQlJfQTmSZao1yPi4xo/+c3A3X/vjixiXcKduwokH+d5Os4c1BNDIFLQQrowEDVpgS7mkWogwhZIbW4GIhBIbEeqFGsL3iBqaKGeGAPRU1qgC49UNVsgtbkZiEAg4ZGqZm3BG0QNLdQTYyB6Sgt04ZGqZgukNjcDEQgkPFLVrC14g6ihhXpiDERPaYEuPFLVbIG83p+RydJxGP445pHKwJ27mDfIunTnLq4xxhffNuvKckjFbgAAAABJRU5ErkJggg==" InformativeScreenshot="4d5da5150cec9b52f2d74ae7efe540bc.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="ImpteCpra" CvType="Text" DesignTimeRectangle="21, 341, 104, 20" ElementType="Text" FriendlyName="'ImpteCpra'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[1]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[1]' check:text='ImpteCpra' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGwAAAAYCAYAAAAf1RgaAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKeSURBVGhD7VZtstsgDPS14gP5OvFlknnT/shBcpdSfS0IDC9pJ6+jl7IzmliLjIgWsJZfqYCfYcDkYnGL/XYHJxePE8FGg5OLxd1utyRXYm9wcvG4SjAA/uTicVkwwA8Ck4vDiWD2fBhkTC4WlwXrDU4uHtdvOq5bWpbFbEtXow9xhOe5ezqvazrfjSD042ruvq9uLUtad52gjWP8D9y46bjv6fQysdhUMKv3J3GFU7G2dKFn5a5pW3eaqY5jwH93btx0kGCrCQbxzm63bzRw2bDzVQiJo4KeHc8nSsUCZ2aFJ1nSnsf8CSRx8vsFWBvn2Q95CLzuvIZ6zWwnWuhhPjMgMjduOkww2d0imLuO7Mpk0QTsswAWB15OSCVMKSwWcKXCoogyr8Vjk3B+AO/x2Gp52K/yuDUgBwPvnWxzZc4MiM6Nmw5XMCkQCmk+73D738Vv4+yUaIHKNyznkPHmysNpceIxdD6L+yRPuzZGeVc3jcQ5HvgOXL/pIOhutB3eFqjjPxKs23RIjnJdqTnBKD8fVqyNTYB89KicE9qNMXi8blzKpsnzEeBH555rOtoCkd8VsBeXT1Cv6dATZjeocWqVCJlTtKLI+pAHa+FnNic8BXZOucWZAVG555uOtkCtMOw3cbKz6WOCOfl7hW+L5/jbCP+yFQF9l6ggER/kyWuhR/YxxpD/YZsAQF551xCZ6zcdsitxhVDBmgINBZSC4D0yVziBH8/vNx0kimtWX2cmOM3DTUfme2uhR83LJxVxGwnennLEKaJz46aD8MccF9IVaxgnnuKvuE4eoIozvBM3bjqcAQ+5f1XIwylSHOII78aNmw4zYHIxuHHTIZ5icnG4qun4+PFzWnB7bdMhnmJyX8e9rukwTO4ruZR+A6zrJA6O2rkKAAAAAElFTkSuQmCC" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Moneda'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_11" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[MonedaOrigen]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="435, 326, 41, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Moneda'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[1]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[1]' /&gt;" Guid="c123b559-56f4-44a3-93b0-7c75f443c969" ImageBase64="" InformativeScreenshot="25adb2009dba810ed7d264be254843b3.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                <uix:Target DesignTimeRectangle="344, 326, 90, 20" ElementType="Text" FriendlyName="'Moneda'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[2]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[2]' check:text='Moneda' /&gt;" SearchSteps="Selector" />
+                                <uix:Target DesignTimeRectangle="344, 348, 90, 20" ElementType="Text" FriendlyName="'Impte.venta'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[3]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[3]' check:text='Impte.venta' /&gt;" SearchSteps="Selector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Impte.venta'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_13" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[Convert.ToDouble(MontoOrigen).ToString]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="427, 341, 132, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'TextField Impte.venta'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/txt[1]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/txt[1]' /&gt;" Guid="151eecf9-94de-48d5-94fe-d909ff339b6d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAIgAAAAYCAYAAAAh3LURAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADCSURBVGhD7dbBCcMwEAVR919RSA7uLIr+khGWtoV5IEj+ecB7jb/v48HNrQI5x3Bzi4vhvm+fb71IF1sgUqQFuqhAwkCELZBaJgMRCCTWkWogwrMFbxA1tFCfGAPRKS3QhUeqmi2QWiYDEQgkPFLVPFvwBlFDC/WJMRCd0gJdeKSq2QKpZTIQgUDCI1XNswVvEDW0UJ8YA9EpLdCFR6qaLZBaJgMRCCSu1/sz8jL6fDysG4Riws0t8nsFAv67uX3HGD/X9uvLN4m45QAAAABJRU5ErkJggg==" InformativeScreenshot="8ee1b000fabd08b1ee4b92cb3e0686a2.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Impte.venta" CvType="Text" DesignTimeRectangle="336, 341, 90, 20" ElementType="Text" FriendlyName="'Impte.venta'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[3]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[3]' check:text='Impte.venta' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAF4AAAAYCAYAAABz00ofAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKvSURBVGhD7VVbkuMwCPS1xgfydeLLxLU1+5GD+C6rpYHWK1KS2dizH6Ouosq0kQQIxPQnJOCbQgzuHG6yz77B4M7hNPGPDAZ3PHe73YI+NT2DwZ3DFYkncgNicMdyMfFEbQAM7nhOE+/fTYPBncPFxPcMBncO1x6u2xKmaXJZwub0nZ3gdW4Pl3kOl90JQdvuuzjzZ3V/+nbncP3huq/h47CkQ/5voETi9rC6P4/tEo7k+sNVEj974nkJl3WOnbDIj+vCrvAAYDev4ZLxqHBLOjkXsbM7QALI9zrCbHBm5NCVvke5f5ZM92dt+JPOdBG7LYsP8sEqESRfEt7h+sPVE3+FromfwuyOaNCiIxEKJsHtyO8IpEgwA/czBJskBQEqVySztNMzZGNyWAd/8I0CiEnK99AYsgvL/sEfPn3xDAH3t7XndUR/uGoSU+LnPCH4FwPI9NpO+mVx59uB4r+fEfX7ywFsL7Mt7YxnDfBM/NPiqfxOevKH4Jl2brtQgNLO8FWuPVwFmkwG+jAAt4Ve854Eq5pGoHpG1u4qKVjC9rLK1m5qVHW9h142/fL1ZRzmDxuFZ2iXZvv0fHmXe224PgzAbFVv2cWKbgVaV2sSouD8uUFy+HzUXWOcIRaE62UcVtFWFC7Y3/153hGGf+VeH67dAEyvE2+0VE/1Lsf3NuP4VkOuS7oIHd75uZrkWc7gk2PgG4/1wCZ76EVU/tR67U/hL2zZOdAzId7h2sNVb57tJkE8CSBehDrLdSlp8cD8f1yPysrWIBMCrKkTHzm3Aczn+z2Ul/PqzryLg2uUx8VSX8JSd4SuMrzL9Yer4MtcHagLMbik94drJsRTrpF4orBz/GSuP1xdiMEdy/WHq2qGwR3PFcP11+fvId8kxw5X1QyDe84dN1wdg3uFC+EvrlTCTpMGZOAAAAAASUVORK5CYII=" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'FeValo'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_15" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[Fecha.ToString(&quot;ddMMyyyy&quot;)]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="126, 495, 76, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField FeValo'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[2]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[2]' /&gt;" Guid="a615b1c4-a334-4101-9409-9027b8943c4f" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFAAAAAYCAYAAABtGnqsAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC/SURBVFhH7ZVBCsMwDATz/xeV9uCfRWVL1ziYUHXPMyBwlpwGoT3Os0pj/E3Wyz4Czd1PZPfZ8f2uMQbzx1wE6qEQeligmDcQgX1WVwgMsCt5myWCwD5y5cW7lAj02ATqgcA+Fii4gQGrKwQG2JW8USIBcuXFo0QCNoF6ILCPBQpuYMDqCoEBdiVvlEiAXHnxKJGATaAeCOxjgYIbGLC6QmCAXcnb8Xi+SqOQ6Y8Xb5aIA40h+53NEvEYsk5W9QaHu1M2aJ9xRgAAAABJRU5ErkJggg==" InformativeScreenshot="453debd305879c262720861522f245b2.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="FeValo" CvType="Text" DesignTimeRectangle="21, 495, 104, 20" ElementType="Text" FriendlyName="'FeValo'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[9]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[9]' check:text='FeValo' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGwAAAAYCAYAAAAf1RgaAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAInSURBVGhD7ZddboQwDIRzLThQrrNcBlS1D3sQ7oLrvyGBzbbdh0pZ4ZGiJV8cQJnauGnbiGRAmAfrk6lh0HlRFKwvlvy3uRisL3a/382w1mKw/pga9mwxWH/sYBiEebD+2G4YVC9Cwfph+zdMdF4U/TtbJxqGidbf4ljBnjUdfIhjSpTqMfKhnuNccr3eRkpy8BWTMedE42QUTAa0VYZBzbhget1uOuQQU6a5ZqyHONbO1ORMS822hXIaSfwqzPaJdA7DataKC6aj3XRUhkGI2baVphGZN9LNzWCXlee5xNKSLTP5WjOwytiBN2qcGI3s1eeWe/9o9EVZu+lwwyRbduZj8RKn85kNqbJDTcmLrul8GosxzkR2fzNby6+autJtMMNVYnZ82x5Yu+mQQ6yyQQcbwafIJa6UyoeSdzBaDKgz0GT7bE0/bbJHjMGvhe33VlNdttcGdDX2Q9NRGyMRxkvJwiimoFyKt2qeZwh0LItuNOIkWw+NjWecpzneY38X1hXZi01HyTDovFfKoGSjmCPlENLyue8VY91oGMa/xz+SPzQsF2QvNx3nNn3Opzg1IFNGyRPG6/i+qfT+xTBrOso3TN+laljwbAjzK7KXmw7LjqokwgSWxdjBP/7fJhnje9xQTUAYJjH6XI85ZJveXlXu54B1JdZuOnxRFKwv1m46XMH6Y+2mgxWsT9ZuOnwerD92aDo+Pr9idD6i6XhDFk2H6z0Y0TencchP4VlVXgAAAABJRU5ErkJggg==" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NSetText DisplayName="Set Text 'Fecha cierre'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_16" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[Fecha.ToString(&quot;ddMMyyyy&quot;)]" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="134, 634, 76, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'26.05.2023'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[3]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/ctxt[3]' /&gt;" Guid="c38fb51b-3580-4ce5-b4f8-4522dcb14b6f" ImageBase64="" InformativeScreenshot="a23ab334064bb084dc4cafba6d64647c.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target DesignTimeRectangle="29, 634, 104, 20" ElementType="Text" FriendlyName="'Fecha cierre'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[10]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpBASE/ssub?2?3/sub?2?3?2/lbl[10]' check:text='Fecha cierre' /&gt;" SearchSteps="Selector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_2" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Gestión'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvElementArea="107, 188, 71, 20" CvTextArea="120, 191, 42, 13" CvTextArgument="Gestion" CvType="Button" DesignTimeRectangle="109, 188, 90, 35" DesignTimeScaleFactor="1" FriendlyName="'Gestión'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpADMN' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpADMN' check:text='Gestión' /&gt;" Guid="7b31dad2-32e8-41db-8c9b-1786ddc7f8a7" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAF4AAAAnCAYAAACG//9nAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJESURBVGhD7ZlRbsMgDIZzrXAgrkMusKfegcdeJC87xSptmjxMMHVIyqoQoJX8S9bgh5Lks0OpNoCoiwR8Jw3DxydgiNpKwHdSBH+5XCQahlR8RgiolgR8RgJ+pRnMOMCgbejX00uDn83oFnEgKA4DQaAjmDl0UbOBcTRu5C5/vQbQUYfAzxOoHQ5WIx8N5BaBX6DfF0NZve4/rx3wnXUcvAKlOAcL2hfmKeCXxfLFF7YFf9E11KUClhiNZfNCYKXzisd2HGdrhTkmrnde8o6D1zBN6s7GalCuINEvB+9B5Ksb4Y5EwV3cw0zbbgXj5+S2miWB/EHi50NCdscKVQLe4l81+fuwWsFkg79MKgC/ekBe2bQ4vhE8MdgPYHfhZMDHBJDYWunYZu5xFYF3dzApB3x294oJiP4y59yK555vUzIoCCxPFFVrBvwmUewNSEGn/QKVgccm7vUuJnc3HDw+z2HwbonNHs/B+/EkMTvyX9Ae1D8Vv1rrHSqe2lj1W78APD5jcqpJAK32eCc68cxG3wFj9kP2cP4mkTEpD/bxVwbPtfJL9vig9BzPQeMF+JYSz7b+VSM/TVzwER6HyMfSz7wd+Lf85dpOh8A/KQGfkYDvpCbgr9erRMMQ8J1C/tndSQK+kwR8Jwn4ThLwnRRPNRKNY9eUqB+h8kWNJeA7KYK//fzGIIlXz/Pgb9+uE4IkXl1v4B2SePW9CJ6UTkCJd743fLEOtilI4tXx4pfrowni1fE8+NwE8ep4fquhIIlX2wP4A20t9t02vsokAAAAAElFTkSuQmCC" InformativeScreenshot="ea6b9823c5e0d23e09c72e9eeedb7996.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NSetText DisplayName="Set Text 'Portafolio'" sap:VirtualizedContainerService.HintSize="434,162" sap2010:WorkflowViewState.IdRef="NSetText_14" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="F/X" Version="V3">
+                        <uix:NSetText.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="133, 297, 76, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Portafolio'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpADMN/ssub?2?3/sub?2?3?1/ctxt[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpADMN/ssub?2?3/sub?2?3?1/ctxt[0]' /&gt;" Guid="12b6eb42-b38e-44ec-abe1-ce8ff9e08fd0" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFAAAAAYCAYAAABtGnqsAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEFSURBVFhH7dXRDYIwFIXhjmTCEo7iRq5i9IFd2EOqp/WQWm7h4qM9f3JN0+DLl0LDPMfIYdrz7y2AzHpIe+29BIjGcdQcGGKGzJcBla8VIBYC9EdAtHwDBeivtBLgD9EKbl+XCDtdrs0pG4bzZ9VXsOLBMy+RGsoKeAJsXCJ7gD3jIQIi8xtYAtZQveOh0soFSDDh5WgFt/B8/6AWICJcief5Tv5rsIIbxn2J1CdPgAUgFnuAdQLM6/QKC/BYpVUT0DO9Riu4mZeI2g5WPHjmJaK2WwFiIUB/BETmN1BtV1qF2/0RMdjU+AelV3gKIVrDeEIxrMc9ywiTAPmQ9UfttfemEOILmSjcDkMFHqkAAAAASUVORK5CYII=" InformativeScreenshot="7fc02961c84d5798f29119d7d8bde1f0.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Gestión' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Portafolio" CvType="Text" DesignTimeRectangle="21, 297, 111, 20" ElementType="Text" FriendlyName="'Portafolio'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpADMN/ssub?2?3/sub?2?3?1/lbl[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpADMN/ssub?2?3/sub?2?3?1/lbl[0]' check:text='Portafolio' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHMAAAAYCAYAAADJcMJ/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALASURBVGhD7VdBcuMwDPO37P/E34k/Y8/O7iH/iG/9R6IVSEKiHLU9tnKEGU4rFDI9hCizQzA8nzmIzrXFiZmeIDrXHjccCaBz7XG32y2bSRxFQOd+P5fMJGqizrXBiZm2/lTUuTa4ZOZXos61wRXfTATxM9wW5mEIA2LejKvo9iWM4xL2Ym9FF/FOXH0AQrFYVIk5rIeNANefc3tYpilc9+90inUewhjF3+nk/WBm/DlN8Se4mu7NuPoAJGbOsU8U+3UKg3UCUXvYK7eH65jNJF51+D1ribouBs30XE33Zlx9AMKJNzO59ubqml07hYWdZ0VeYoeBH0dqLGIXrTgYjpviZuxFV2beDsAhT+pwvB860vLJdQuuoiVknwVxNq4+AElh3NVqazUXHTSEecWuiG1OXcuC4nOnz9Jug9lAkQOAGanweiWng8E8doKea84j71eYib0uL7W61Z6nQZyREzMf8ReGQIqsZoLb0DWxUqJhAU36eG7hYoawyHfb93AG8fkIAn/PV2v+vjIPv4e6T/PIwbB3uPNdXvJikPoq7zm5wkxCDEtXVgxfKJz6osiug1jk9LyDQcJB5q9adm42VnTo+JeDoXl4oGCmGG63Q5l3CJd4e/i8ANdn5JKZhAjEzPyNLDaigK5riy5wZioOBgEofNrvO9d3aYS9A/Povy32LMuTOtJpFfm2SHkj9H3PyxUDUBKhSGZm4mIotBN56osOYpFVKH/HYAMtcccAZFe2HgwWXc3ULuXa7fXdZybym3k3rdwOEXJ7FIdK34VBnI1LZhYiMzN3HxQKWaOI6Zp0OhaZOnLUSoHRNbae5nBJneu7tLLXd6nl4TdTTKtoifS8k3P1ASiic+1x9QHoIAI69/u5+gB0EHWuDa4+AB1EnWuDKwagP3//9Wg4+gBkaJn7iBM8ow9AjXMwUbkQ/gNloNHBFcWItwAAAABJRU5ErkJggg==" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSetText.Target>
+                      </uix:NSetText>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Datos de pago'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvElementArea="296, 234, 110, 19" CvTextArea="308, 236, 81, 15" CvTextArgument="Datos de pago" CvType="Button" DesignTimeRectangle="297, 233, 90, 35" DesignTimeScaleFactor="1" FriendlyName="'Datos de pago'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE' check:text='Datos de pago' /&gt;" Guid="924d3961-91ce-4a62-b731-e8df7fbcd8ac" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAF4AAAAnCAYAAACG//9nAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJeSURBVGhD7ZfRbcQgDIaZi4GYhwX6dDvk8RbJS2doXypdJYoBg00IV6UhVCf/kqXDgGN/dlJVOdEUCfhJEvCTJOAnSd1uNyd2vYWJhx+iayXgJ+k1wa/WaW3dmpb/UcfBQ3FKOUXMLGmvq9VZrZ0dSeX1wRuXWadG6KdEBTzoPPCgxfjJj77VavY2xIYAdP6WKASUGhf9vDGLKed3G8vue2Pg6XM7TU8Ns/l55Wy7HtTiDNljz9ip61zwIYFGYeEs+lsTH8HkTxU0EMHR3z6+3QQHVfcTQDwJjcugWLxKCRLGCbBbZzf10EZQBvt1nQy+elAW+DvgK1As+R4oVJ0LiwexaJ47wwHq5cFEathwIHc68YZOPH890d8Av4FLGxh/Y5xtU73q+7TgkGe5z3Op1AEFatazyZ3c6dQ17BvPfocHYgEN8JtYvGBU99WnfraGWPWA7KgV51k99R2aO70fVPbOAx/WZSIDpLLwewUkfHP55JZJCCKTslpTGgB+fjGJN6puEPvGey1mpxEVRFrDfj3wbJI729uv64/g6etbw4wJhT1tnKFTTu9ioSweARMmreGvRc5pD5ZPYQSQ4/BEi+qaWIxOPTRH728NZNwv/uPgX1EAicE+oF/GEPBUB8HT/zO6byWRgJ8kdb/fndj1JuAnWfjUiK6XgJ8kAT9JAn6SBPwkKfX27sQmWNMpNt7S5IsuloCfJPX59e3AULgW31hfAI9qHRDfGF/+1Hz4BRpKfON8AXzvgPjG+BRdoMQ33pfBo+oDIPGd7wvgUa0D4hvjI39cH9lQ4hvle7gfhW9l7vkO2tcAAAAASUVORK5CYII=" InformativeScreenshot="1eda591cffbcdb9f115bee588bee8fc4.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Estructura' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'CTextField'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="+" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="33, 363, 32, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableCol='0' tableRow='0' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="bb1ba533-a288-4fed-aa4a-3d210e3d274d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACQAAAAYCAYAAACSuF9OAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADcSURBVEhL7ZbRCoMgFIZ9Wp8j9hLRdU/QYwSxB+hKBl7tbjduETvbLyIVZyTmKrZ++BBEjx+oqLgIQRxa6yC4uYAbG4IVapomKUtqeiF9eyShLEsrhDaG5EIIasYmuZAxxgqhjWF/QjjZqYWWsIJQTYWUJFkyqtR4/EpCObWdO7U+HbX5JkLgTv3TefisKVQXzPY4soqu/RZCeftechJzptMhFCCkjKIqwxbuRmgsMeSPhLiFP/UP+J4Qd+XBnNDx2s/w+0L4hqLm9GsaihdKyZKaVogjNNxcEBeiFybAHo62BOJ4AAAAAElFTkSuQmCC" InformativeScreenshot="5472b02eb4f370c83fc8997be9735b45.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'CTextField'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_6" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="USD[k(Enter)]" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="52, 363, 39, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableCol='1' tableRow='0' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="49f7f0d1-3fd3-4e6c-a6d6-5099f2c7ef89" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACsAAAAYCAYAAABjswTDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADiSURBVFhH7ZdRCoJAFEVnta5D2oT0rRtwGYK0AL8kmK/++pkS6dYdMmZqgpoSnzAHDvOQBx1QxNReKUxqrUXatq09FQfK2GmWqtLHM8qytLE8Y6yqCnPCUGJjCWNjYfCceLHGGBvLM8YU6/AS+4sLxzbYZhmyoDnq3t8XEFugG+yOw4CuEBdLTxgvdsdBSmyzDdzyu3mNw8h1SbFFd8t5wuywSbGf83Vsb3rUOR+LVcT6ga4p1iEcG4p6d91xmdjQa4tKi01fXX9ivbH8McbyjHVOHrEcKGOnWareX3GpMBQArnIPEZpa1kWxAAAAAElFTkSuQmCC" InformativeScreenshot="d4dd66f2fb7f857d80b0d3cfc95ad3a0.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_3" />
+                      <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Click 'CTextField'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="92, 363, 81, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableCol='2' tableRow='0' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="4d31adeb-f2d8-4810-8bbe-1dd6252f3a45" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFUAAAAYCAYAAACLM7HoAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABrSURBVGhD7dLBDcAwCMVQ9p+NNZiDFlXpAsE3W/oK56dEVXVm9rzubscx5nC7i36bw+47jqIuJiqQqECiAokKJCqQqECiAokKJCqQqECiAokKJCqQqECiAokKJCqQqEA/6hxud/7UxT7H7gfstijC5Fbr0wAAAABJRU5ErkJggg==" InformativeScreenshot="fec79fe222154b5cf14f835f1a72ba14.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Banco propio'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="%[k(F4)]" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="490, 429, 41, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'CTextField Banco propio'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/ctxt[4]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/ctxt[4]' /&gt;" Guid="47d2f2f4-06fd-4953-bee5-a1f517e0f644" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADsAAAAYCAYAAABEHYUrAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEvSURBVFhH7ZhNDoIwEIV7Wk7hAk9BXHMCdkY3btm4Z0dcegAx+DMyTacpOPwECOmgL3kheQzNfHFaIuqiFHB+A1iTls64vtAot47Ul2nYrgKSL5nbL2WoIZmFVZuT947jWMPidYw1rKauFvNZ1B/1O0aiYIui0LB4HePaGPusWWBpA0uBnWLhsCnsggAC1iEkeb1ew9JiPqsdNoKsNEVWJWQRA2vuCoVF3+HxMkVWHbCixjjdMSNrHCZwfWJ1C6y4PYuwUVbhNHQ7w/YP24BFrQU2L3JIQhzrNRxQvbB1QNcyD6ixsCL3LAfVljuWCcu9dtB9sD/3r4cW81mzwUoa48mw+8NRL+a78dMK9tv83DLU9pcl0YHla0b99tVxmYblTOIeWirj+kIPefY7A/gAsHlkzgG1VpAAAAAASUVORK5CYII=" InformativeScreenshot="b5aebe15dccbb07467fe02d5286bfaaa.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvTextArgument="Banco propio" CvType="Text" DesignTimeRectangle="378, 429, 111, 20" ElementType="Text" FriendlyName="'Banco propio'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/lbl[5]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/lbl[5]' check:text='Banco propio' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHMAAAAYCAYAAADJcMJ/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALQSURBVGhD7VldztwgDMy1vhwop+gdNpfpqmpfeo9960GaeowHbCDR16clnxjJ2jAM5scYkHY5HP46IyY3NvdnWbLlYNYiYHLjcwgiOQ1mTzS5e3AM5vLtdwwmwfLkxucQTCAEk6BocvfgmmASXkRMbmyuOWaBWgRM7j5cc2f2RJO7B9d/AL3240NSd3G2PWND4ktxmPe6H69EnevMiFG4/gNIg7kd3618PDcJaCpfOQMm9z6u/wCyYEoyKnxwX/saMvZjt31su/qxsW49UFU6fR37WtotzABpt5KTNg+mhaC0FUDX8Q8wo1JdGncac9SqL9Puzg/69H3Abd2eGtUZWB6F6z+AMCkuipgGEOesIepsoWzyWYZs5sJoURZFKnNbMfGsAc5HeNWm6ATOPzgdU7Xw7Bsb52F+Fd6vjrnvR/vQ79jej4toxid4N9d/ANmE065MVhbK6WR6+2q7Ni9EQiw/j80d06mtwGkSB91JFlT+gxbjdX6asTitzs1rrS5vSNRdaACODUaMwF08gNwdicm5RY5H7ScWtPZnaHd8yYigg3l/KF8FqMlwl2nOT+ojbgqt67QPJ4gZMQr3uQeQWwxdqHwEgz9ZUF9u/BUNePgCQoAMHGzwZ+XcFt+uTsdi/aX2neyDDjA/qkU71HlORS7gmUtgeQTuPx5AaTK8P4vOjh981wuay2kz8N7lIJodX2Vq0QmCvzIOoAmQ9Ue/9Z3ptX4+pQ+XyUCVqQS+acQ7uYsHULkveZQmYJcav27HJpl5uuPDAlSvWa4UdOT8BnKmCDox57vuO3POb85S4cPczsYcdD5LE9SXGfFurv8AMgzFVQEDujpnROAQJL8RwBmCznAnrv8AEngR8VauCuapzoxoOJ99iVE0OsFduPkXmJYS7s7Nv8AMX4Hr/gX24+evaTc0BBO/93kAOSMml76ZmUAIJsHy5MbnEMxky/EPJyI+AelDAl8AAAAASUVORK5CYII=" SearchSteps="Selector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_4" />
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" Shortcuts="[d(hk)][d(ctrl)]f[u(ctrl)][u(hk)]" Version="V3" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'santander'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_8" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[BancoPropio+&quot;[k(Enter)]&quot;]" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="116, 33, 286, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'santander'" FullSelectorArgument="&lt;sap id='usr/txt[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/txt[0]' /&gt;" Guid="5e514afc-8a33-44d1-a128-9077579208c4" InformativeScreenshot="34fdf2b470b0783f09df5fc44e1949da.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='#32770' title='Buscar' idx='*' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,225" sap2010:WorkflowViewState.IdRef="NTypeInto_9" Text="%[k(Down)][k(Enter)]" Version="V3" />
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_5" />
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_8" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'ST01'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_11" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="%[k(F4)]" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvElementArea="489, 451, 42, 21" CvTextArea="491, 455, 30, 11" CvTextArgument="ST01" CvType="InputBox" DesignTimeRectangle="490, 451, 55, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'ST01'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/ctxt[5]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/ctxt[5]' /&gt;" Guid="a56956c3-0ba5-450d-90f0-c28b96a68018" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADsAAAAYCAYAAABEHYUrAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH8SURBVFhH5ZhNbsMgEIU5TE/Bgdj2Al2kN2AXZZ0TZGNV7abbbLqPvIm67AHqqn/TGQIY8NghsRNh9UlPcYYBzYcByxavQgDnX2hF185O14hxdZFz+nIxA+vEJZQWc7BOfXlczMOKu+fivV6vDSz9nmMDa6hxsJLl6gtX4qliYcWIAS8lqq9pGgNLv+f4f8G6TTwX2DH2VPOE3cJKKVCsF7DZx/mGil3GdQVKCnMtJHaWEnSNYS0PsciHNqdKSZCmn4YgjENWoLFNCAWVjeWqH3YJu0+b5PUJuyUDS6AcrEZAD1DX+L+FVaZSmgxtmgnO5dYaJ8aR1BpUOAtWNPY0sOQP+PqxSV4nwyJA1S20VQsbKgbJycmTh92umCVrvdjA2zdlD8CSUth0GXdvUB4IBzYadrlDnETvL3B/DNYkojqwoQi8s89mCsst41ThvjwoB7a+zDIegN03e9gsaFnn7tmbW5BYJJ5LVlS0ik7WPlg6oLQjwQNKTn1AHYWNAUMPwOLsuD2bPFrSx48/fa20sm00YTZG0n48vn1I08ASKSqCxUJKUwTLQfXFA+cdUAUoguUeO+RjsOZFAO/uXGDHv/UwsNd0ji4GW6Img314fDKDlW76tEL1pp9bcm1gSXR3nZ1KjLl6SUN5XMzAch7qdK0YVxc5zXMajgH8AYvTQp8JDJeqAAAAAElFTkSuQmCC" InformativeScreenshot="766b62f5e0152fbbaaa1fd861ad8932b.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_6" />
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_12" Shortcuts="[d(hk)][d(ctrl)]f[u(ctrl)][u(hk)]" Version="V3" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'PEN'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_16" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="[&quot;USD&quot; + &quot;[k(Enter)]&quot;]" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="116, 33, 286, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'PEN'" FullSelectorArgument="&lt;sap id='usr/txt[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/txt[0]' /&gt;" Guid="3f300363-eba6-4c70-95cc-3d071d668b64" InformativeScreenshot="408fcbac03500b2e135c368f5763a2ee.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='#32770' title='Buscar' idx='*' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,225" sap2010:WorkflowViewState.IdRef="NTypeInto_17" Text="%[k(Down)][k(Enter)]" Version="V3" />
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_9" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V3" />
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_8" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Resumen'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_6" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvType="Button" DesignTimeRectangle="161, 494, 20, 22" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Button Resumen'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[0]' /&gt;" Guid="96340a72-5d8c-446e-8251-f2e0a94491a0" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAaCAYAAACtv5zzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFoSURBVEhLtZO9agJRFITvYwl5mBT7ItbuM0gK7ZJi2yA2gVR24VZWFoaEEDAa0IAxJzvXneue/UW9OzBwPKvzwZnV/B7+hKZC7jyAKn4BumZnfvYHN4zHYxmNRkGMLAjZxk2p8CCUkIVwD8CA5W63C2IF4NAFALoc8BHL5tHI172R9XMs29wzZFG+5PMAVr6zcHr9Yv1zApCtStYhTW4H8DKXl9xyIg/gcDagwQRA7QDbl8gW9yuJJp9i1e5kZFEtJU8lGtyIGfQlye2TyULMcCG92Sb33ZMJQHZjyUmC8MzJ1O3sbOnCj15K/K5/AyOLl6kv+fVOegzP7E41f8sBUj+UT6UAHDRgLvFQhx99PBVPRBdPRQBUCbBPtxXhmd2p0pJzgOKpkEVVlMxi611+q7QJQHapZFVsrfVbVTSyeJnL/8kNVgAOXQCgzgBURcnXmwBkq5JDmpdxgNV2702F2pn8ByrcTuQfI3a1z6g7LMkAAAAASUVORK5CYII=" InformativeScreenshot="c4cdd90e4c0cb4f7c232fb16e9f70ac4.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_7" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Copiar'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_7" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvType="Button" DesignTimeRectangle="154, 560, 20, 22" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Button Copiar'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[6]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[6]' /&gt;" Guid="d894616c-6c89-41fc-a181-1ec2a86aeb7e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAaCAYAAACtv5zzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEvSURBVEhLvZZBasMwEEV1xVxC59A1vLZ32USr0gN0oX0PMAfIolBSg0OZeuSM0ViKZMWiAx+hsf2f9QeDFc413n9XcbXqqXDD1bKnhmHwG1r7vm8i8qKiVVGDitcWFXoKwDiOTeS95lRWAG9SN7+iLKDTGvVGxkJkklMB0KHbPFAr8uLYoxnEAEBr4lPpzIuUAWDRPIyMdTNga+aWKI1FEP1F3ktENOUiohM8AfgXiOcTeh4GkDoXXtsDSEb0id/vCr/OpBO+BQCtDVqQAI5955C3vVkACA85a0RUZUDxBIE+LggJwMEZSBUBP7sAdSdgzwQgHN6z70AqBeDYoxnEeu0E7FkBSF1bVBVRLALI2FI6AKjXvwA4djGDlmJP/19Edb1Nq7ha9Dwgd8Ox3oR/YQB7tTW+YwcAAAAASUVORK5CYII=" InformativeScreenshot="a29a984a7452d443f1d5a285e817280c.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_10" Shortcuts="[d(hk)][k(down)][u(hk)]" Version="V3" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Pegar'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_8" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvType="Button" DesignTimeRectangle="175, 560, 20, 22" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Button Pegar'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[7]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[7]' /&gt;" Guid="d1400a08-c245-4bec-b371-40220d733cc9" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAaCAYAAACtv5zzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE3SURBVEhLvZNBbsMgEEW5aySfg31PwNreZcUyB8iCfQ7gA3RRqWksJYomfNLB2BDX1KN86QsH8H8w46jhdic2S3IuAljzDdCWOdV1XXjA2LatiDkTIIUJiEcJIYtvEgB4COMwiPhtAOhPgLOamkaTsX1xvWRksSY9yDc7MtpS31vSGLP1sjkzlghigGkaf+I1NuRmweyQ5cMjIC2RWXhxtL9ZFeBaC1g2Z0IVgJ6snpfJN9/le5HFKvRgGTAGokxlCGfi4BsAiZ2dzIcsHx4BNSUy7kTfxx2d0zVnSCf/k42AwtoLABQAl9obHBR97X99+KBLAcD6Rw/WA3BwoSbnAIRHwLRE0299fFEI8NpPQApPXQJAFYD1RhYr64GEOTOWCMIoaYQHAMI/f67RLKk5lf5gyc0RPQDcb7Rg3tW2cQAAAABJRU5ErkJggg==" InformativeScreenshot="1b9efacf7b5ef6613d401c9ed692f956.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_9" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '-'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_13" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="-" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="33, 384, 32, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'-'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableCol='0' tableRow='1' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="040b4cb1-5275-4a97-96d4-5ff2a39f140f" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACQAAAAYCAYAAACSuF9OAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD+SURBVEhL7ZYxCoMwFIYzdesFeopCl57IC/QCoZcQZ0/gMQRpdycpZOrWJa1In74gQeXZpjGNQvvDRyCY9z6MwbALY0BhGmotYhsllGWZU6bU1ELi9nBCHMdKCEcbnAthsKZttNBmvSIbfIqUUgnhaMPyhIQQzoWm4EEohSgIICDhkBT95z0JhZCX7VerU0IeziKE3KF6th46PoXSiNieFp7AtZpDKMybloPIExyNhbYH2DXHlfXYAz/TjcdwJ+TxDRWygITjFi5GqC/R5YeEqMZj8x2+J0QdeeSd0GL/9lRxG7DoX+gVeA3FmsOrqSlayCVTaiohCtNQaxG7ANQORPCl0/0NpwAAAABJRU5ErkJggg==" InformativeScreenshot="b41ac95b751d70c956342bee9ad4c30b.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Checkbox'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_9" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable DesignTimeRectangle="14, 363, 18, 20" DesignTimeScaleFactor="1" ElementType="CheckBox" FriendlyName="'Checkbox'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableRow='0' /&gt;" FuzzyMatches="10000" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="aa223ba5-7d10-48fc-b22d-a3990c6708a5" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABYAAAAYCAYAAAD+vg1LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABZSURBVEhL7dAxCsAwCIVhT5sj5hRewSXgBbo5WV4gtnvt9gI/OH1KxMwyIlJVW4Ll7tkOnwrGlo6A4hEm/ES4+heeg19B+BXh3RKpCsamrwE8c/vFQP2KvAF/SoBfuHbadQAAAABJRU5ErkJggg==" InformativeScreenshot="fed5d15b3bcec8e0595480a29e2e73df.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_10" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Copiar'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvType="Button" DesignTimeRectangle="154, 560, 20, 22" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Button Copiar'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[6]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[6]' /&gt;" Guid="d894616c-6c89-41fc-a181-1ec2a86aeb7e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAaCAYAAACtv5zzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEvSURBVEhLvZZBasMwEEV1xVxC59A1vLZ32USr0gN0oX0PMAfIolBSg0OZeuSM0ViKZMWiAx+hsf2f9QeDFc413n9XcbXqqXDD1bKnhmHwG1r7vm8i8qKiVVGDitcWFXoKwDiOTeS95lRWAG9SN7+iLKDTGvVGxkJkklMB0KHbPFAr8uLYoxnEAEBr4lPpzIuUAWDRPIyMdTNga+aWKI1FEP1F3ktENOUiohM8AfgXiOcTeh4GkDoXXtsDSEb0id/vCr/OpBO+BQCtDVqQAI5955C3vVkACA85a0RUZUDxBIE+LggJwMEZSBUBP7sAdSdgzwQgHN6z70AqBeDYoxnEeu0E7FkBSF1bVBVRLALI2FI6AKjXvwA4djGDlmJP/19Edb1Nq7ha9Dwgd8Ox3oR/YQB7tTW+YwcAAAAASUVORK5CYII=" InformativeScreenshot="a29a984a7452d443f1d5a285e817280c.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Pegar'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvType="Button" DesignTimeRectangle="175, 560, 20, 22" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Button Pegar'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[7]' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/btn[7]' /&gt;" Guid="d1400a08-c245-4bec-b371-40220d733cc9" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAaCAYAAACtv5zzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE3SURBVEhLvZNBbsMgEEW5aySfg31PwNreZcUyB8iCfQ7gA3RRqWksJYomfNLB2BDX1KN86QsH8H8w46jhdic2S3IuAljzDdCWOdV1XXjA2LatiDkTIIUJiEcJIYtvEgB4COMwiPhtAOhPgLOamkaTsX1xvWRksSY9yDc7MtpS31vSGLP1sjkzlghigGkaf+I1NuRmweyQ5cMjIC2RWXhxtL9ZFeBaC1g2Z0IVgJ6snpfJN9/le5HFKvRgGTAGokxlCGfi4BsAiZ2dzIcsHx4BNSUy7kTfxx2d0zVnSCf/k42AwtoLABQAl9obHBR97X99+KBLAcD6Rw/WA3BwoSbnAIRHwLRE0299fFEI8NpPQApPXQJAFYD1RhYr64GEOTOWCMIoaYQHAMI/f67RLKk5lf5gyc0RPQDcb7Rg3tW2cQAAAABJRU5ErkJggg==" InformativeScreenshot="1b9efacf7b5ef6613d401c9ed692f956.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_11" />
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'USD'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_14" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="PEN" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvTextArgument="USD" CvType="Text" DesignTimeRectangle="52, 384, 39, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'USD'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableCol='1' tableRow='1' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="cae82fc5-e495-40df-8dbc-459b30855710" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACsAAAAYCAYAAABjswTDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEWSURBVFhH7ZTbDcMgDEU9FwOxSBZgh+zAFNkA9adSF+hfpUquL4+GJulHIlCIxJEc7DzECTLQ4/nicRz5TuTHo1GTaZr8SEgQkE15q0GQTNEqEAXeMBWt0mVr0WVrsZI1ipjkRCDSbJ1h5XMJZfyL7Czr9I7Skis2Tu5bHb9LoVjb8EkpNlYWMlEsYkQqzYvcywHnpI6yKE0u6OYfKcQBWRGw2wa/soKstipou1t22Qa5y0oWbVSwF/bL5kAcvZ3K82XRl39kBav/9axQvw2CgI596TBhMsBKyY/IvopgE2m5xmqxwfLNV4JN2bC6c1/O80MWx1V8JsfTV+aco6tdumwtumwtrimL5CpB79vgE4ytRvAb+APSQvPYMaX1QAAAAABJRU5ErkJggg==" InformativeScreenshot="ccb177be63dc09f1cd377f78964c93e7.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'USD'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_15" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Text="PEN" Version="V3">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CvTextArgument="USD" CvType="Text" DesignTimeRectangle="52, 405, 39, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'USD'" FullSelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' tableCol='1' tableRow='2' /&gt;" FuzzySelectorArgument="&lt;sap id='usr/tabsTS00/tabpZABE/ssub?2?3/sub?2?3?1/tblSAPLFTR_SUBSCR0610_TC_PAYDET' /&gt;" Guid="f18a2866-58df-4c92-b2e2-d3edff0410a3" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACsAAAAYCAYAAABjswTDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEUSURBVFhH7ZTLDYQgEEBpxCYMF1uwg714swAL8OTdDqzCOxVYAJftZJPZGQQVFw9+yEICyYszCvExjjDAMU0TXYIdxo9REAvs8+5UQNdQMX5J9mmSrC/ilu1zBowRHEZRQqFiJC/nRaKC2szJOcYZ9ALvD1yvM2RQD/bL7uKoLMloMU2PUuMmVnKUiwZzLYu5bLeCzboRvfYuF2RRYGis5wZbFsFqF6177hVOy+7bYFu5H1lqo1e15jc5L7uFxKm3dR6ALPXlgSwyvo56FvHfBrNArftS0gtNdahSuBG5fHr6iThIFe9l7Z/vCZyyc3XXvlyqqmTpuNLP8HhaZP5zdLknhkCS9UWS9UWcshTEQkSV7eAL1NQqfRcMq2MAAAAASUVORK5CYII=" InformativeScreenshot="f538a3e5f04ca3bafc90af6c82a719c1.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Operación contado/plazo Crear: Datos de pago' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive" />
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_11" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V3" />
+                      <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="434,90" sap2010:WorkflowViewState.IdRef="Delay_12" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button btn[11]'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_14" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CvType="Icon" DesignTimeRectangle="220, 41, 26, 26" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Button btn[11]'" FullSelectorArgument="&lt;sap id='tbar[0]/btn[11]' /&gt;" FuzzySelectorArgument="&lt;sap id='tbar[0]/btn[11]' /&gt;" Guid="1c2221c5-50f0-41fd-af32-8926f724359d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACnSURBVEhL7dZBCsQgDAXQuf/VvIML9268gCWBQPh8NWWYloEsHqjNz9/2M8aYb8jix2SxqrXOUoqSu50j/Lzs8Xs9WrxaFMHyTBYrDPr7CcszWaww6O8nLM+EinvvYSzPHIu/xfaLLFbRMBPN/kcxvqNdFt0uXs3YN/bG0OLWGg3jGbF3m0e0WODPgMAzYu82j5bFwsrtjksRm7Es2hb/UhY/5qXiMS92rPdX/lbjMgAAAABJRU5ErkJggg==" InformativeScreenshot="23cad86e9fdd14b7f743a7346f7bb9f1.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector, CV" Version="V2" Visibility="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NGetText DisplayName="Get Text 'Almacene la'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="0bc38d8a-c52b-41b2-b5a0-5919ee24c791" TextString="[FooterNumOperacion]" Version="V3">
+                        <uix:NGetText.Target>
+                          <uix:TargetAnchorable CvType="AnyWordGroup" DesignTimeRectangle="8, 672, 932, 26" DesignTimeScaleFactor="1" FriendlyName="'Almacene la'" FullSelectorArgument="&lt;sap id='sbar/pane[0]' /&gt;" FuzzySelectorArgument="&lt;sap id='sbar/pane[0]' /&gt;" Guid="aa220702-8d5d-46c5-a302-6bb8989ac903" ImageBase64="" InformativeScreenshot="81f19f0f51dca401abb13251c6f6049e.png" ScopeSelectorArgument="&lt;wnd app='saplgpad.exe' cls='SAP_FRONTEND_SESSION' title='Crear operación financiera' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                        </uix:NGetText.Target>
+                      </uix:NGetText>
+                      <Assign sap:VirtualizedContainerService.HintSize="434,82" sap2010:WorkflowViewState.IdRef="Assign_1">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:String">[NumOperacion]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:String">[FooterNumOperacion.Substring(FooterNumOperacion.IndexOf(" en")-4,4)]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:ExecuteNonQuery AffectedRecords="{x:Null}" ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" CommandType="Text" DisplayName="Run command" ExistingDbConnection="[BDSAP]" sap:VirtualizedContainerService.HintSize="434,89" sap2010:WorkflowViewState.IdRef="ExecuteNonQuery_1" Sql="[&quot;Update FXPF_FTR_SAP set NumOperacion=&quot;+NumOperacion+&quot; where Id_FTR_SAP=&quot;+IdRegistro.ToString]">
+                        <ui:ExecuteNonQuery.Parameters>
+                          <scg:Dictionary x:TypeArguments="x:String, Argument" />
+                        </ui:ExecuteNonQuery.Parameters>
+                      </ui:ExecuteNonQuery>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="222, 0, 766, 662" Arguments="/LSXML_FILE=\\gerdau.net\NETLOGON\SAPGUI\GT\FULL\SAPUILandscape.xml" FilePath="C:\Program Files (x86)\SAP\FrontEnd\SAPgui\saplgpad.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEsSURBVFhHY/j//z/jQOJRB4w6YNQBA+8Ap5rV7E7Vqw8OCK5ZU8jgVL2GE8j4PwB4rXPtGsGBcgDIcmFIFNDfAXDLwQ7Y2K1s71i9+r9j9Soq4dVAS0CYsOVgB/zeJvL17WbF/9TAJ5dY/PevngZ1BGHLwQ74v1PkPzXw7RVq/wMKav7blS7C5gCsllPNAXdXqv73za35b1u8AFsUrAdaLojNchCm2AEgy71za//blSzE5vP1LnVrcVoOwhQ5ANXyVcgW/yXGchBmeL9BorSnO/Z/d2ckiTjqv19BI0WWgzCDVe4MTvuKZf/ty5eSjB0ql6MHO9hy5zrccY6OqVkQQX1OvOUgTC0HkOxzGKaWA4iOc3RMeXVcs2YmuZaD8GiLaNQBow4Y6Q74zwgA6ZMB6Xx2NTYAAAAASUVORK5CYII=" InformativeScreenshot="c4c89f7a26848238b7aea23071b58a77.png" Selector="&lt;wnd app='saplgpad.exe' cls='#32770' title='SAP Logon Pad 750' /&gt;" Title="SAP Logon Pad 750" />
+                </uix:NApplicationCard.TargetApp>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NApplicationCard>
+            </TryCatch.Try>
+            <TryCatch.Catches>
+              <Catch x:TypeArguments="s:ArgumentException" sap:VirtualizedContainerService.HintSize="534,21" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ActivityAction x:TypeArguments="s:ArgumentException">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:ArgumentException" Name="exception" />
+                  </ActivityAction.Argument>
+                </ActivityAction>
+              </Catch>
+              <Catch x:TypeArguments="s:NullReferenceException" sap:VirtualizedContainerService.HintSize="534,21" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ActivityAction x:TypeArguments="s:NullReferenceException">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:NullReferenceException" Name="exception" />
+                  </ActivityAction.Argument>
+                </ActivityAction>
+              </Catch>
+              <Catch x:TypeArguments="s:InvalidOperationException" sap:VirtualizedContainerService.HintSize="534,21" sap2010:WorkflowViewState.IdRef="Catch`1_3">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ActivityAction x:TypeArguments="s:InvalidOperationException">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:InvalidOperationException" Name="exception" />
+                  </ActivityAction.Argument>
+                </ActivityAction>
+              </Catch>
+              <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="534,21" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ActivityAction x:TypeArguments="s:Exception">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                  </ActivityAction.Argument>
+                </ActivityAction>
+              </Catch>
+              <Catch x:TypeArguments="uue:UiAutomationException" sap:VirtualizedContainerService.HintSize="534,21" sap2010:WorkflowViewState.IdRef="Catch`1_5">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ActivityAction x:TypeArguments="uue:UiAutomationException">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="uue:UiAutomationException" Name="exception" />
+                  </ActivityAction.Argument>
+                </ActivityAction>
+              </Catch>
+              <Catch x:TypeArguments="uue:UiNodeHasNoItemsException" sap:VirtualizedContainerService.HintSize="534,21" sap2010:WorkflowViewState.IdRef="Catch`1_6">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ActivityAction x:TypeArguments="uue:UiNodeHasNoItemsException">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="uue:UiNodeHasNoItemsException" Name="exception" />
+                  </ActivityAction.Argument>
+                </ActivityAction>
+              </Catch>
+            </TryCatch.Catches>
+            <TryCatch.Finally>
+              <Sequence DisplayName="Finalmente" sap2010:WorkflowViewState.IdRef="Sequence_10" />
+            </TryCatch.Finally>
+          </TryCatch>
+          <ui:ExecuteQuery ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" CommandType="Text" DataTable="[RegistroBD]" DisplayName="Run query" ExistingDbConnection="[BDSAP]" sap:VirtualizedContainerService.HintSize="552,112" sap2010:WorkflowViewState.IdRef="ExecuteQuery_3" Sql="Select * from FXPF_FTR_SAP where NumOperacion is null">
+            <ui:ExecuteQuery.Parameters>
+              <scg:Dictionary x:TypeArguments="x:String, Argument" />
+            </ui:ExecuteQuery.Parameters>
+          </ui:ExecuteQuery>
+        </Sequence>
+      </ui:InterruptibleWhile.Body>
+    </ui:InterruptibleWhile>
+  </Sequence>
+</Activity>

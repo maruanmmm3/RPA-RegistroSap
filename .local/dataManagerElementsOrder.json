@@ -1,0 +1,45 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "Fecha&Sequence_1",
+        "ClaveSQL&Sequence_1",
+        "BancoPropio&Sequence_1",
+        "BancoSAP&Sequence_1",
+        "BDSAP&Sequence_1",
+        "IdRegistro&Sequence_1",
+        "FooterNumOperacion&Sequence_1",
+        "NumOperacion&Sequence_1",
+        "MontoDestino&Sequence_1",
+        "TC&Sequence_1",
+        "MontoOrigen&Sequence_1",
+        "MonedaDestino&Sequence_1",
+        "MonedaOrigen&Sequence_1",
+        "CodBanco&Sequence_1",
+        "Banco&Sequence_1",
+        "RegistroBD&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "AsignarCodigoBanco.XAML",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}
